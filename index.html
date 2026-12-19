@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5dce5">
+<meta name="theme-color" content="#fff0f6">
 <title>oi, saudades</title>
 <meta name="description" content="Uma contagem regressiva até 7 de janeiro de 2027.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{--bg:#f5dce5;--ink:#4a2437;--muted:#9a6e80;--line:#e8b9cc;--accent:#c84f82;--panel:#fff8fb}
+:root{--bg:#fff0f6;--ink:#513548;--muted:#a17d91;--line:#f0cddd;--accent:#d96f9e;--panel:#fffafd}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 8%,#fff2f7 0,transparent 35%),radial-gradient(ellipse at 90% 90%,#ecc1d2 0,transparent 38%),var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;padding:24px;display:grid;place-items:center}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 8%,#fffafd 0,transparent 36%),radial-gradient(ellipse at 90% 90%,#f3d8f0 0,transparent 38%),radial-gradient(ellipse at 48% 100%,#ffe4ed 0,transparent 35%),var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;padding:24px;display:grid;place-items:center}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
 .shell{width:min(100%,900px);position:relative}
 .meta{display:flex;justify-content:space-between;gap:12px;margin:0 2px 15px;font:11px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 70px rgba(126,45,82,.12);position:relative;overflow:hidden;min-height:570px;display:flex;flex-direction:column;padding:clamp(22px,5vw,54px)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 70px rgba(177,104,145,.14);position:relative;overflow:hidden;min-height:570px;display:flex;flex-direction:column;padding:clamp(22px,5vw,54px)}
 .card:after{content:"";position:absolute;z-index:0;width:clamp(210px,38vw,360px);height:clamp(210px,38vw,360px);right:-100px;top:75px;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 0 22px var(--panel),0 0 0 23px var(--line),0 0 0 48px var(--panel),0 0 0 49px var(--line)}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;position:relative;z-index:1}
 .brand{font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.11em;line-height:1.7}
@@ -55,19 +55,19 @@ h1 span{color:var(--accent)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 
-.music{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-top:14px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 42px rgba(126,45,82,.08)}
+.music{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-top:14px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 42px rgba(177,104,145,.10)}
 .music-copy{min-width:0}
 .music-kicker{font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px}
 .music-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
 .music h2{font:600 clamp(1.45rem,3.5vw,2.3rem)/.98 'Space Grotesk',sans-serif;letter-spacing:-.065em;margin:12px 0 9px}
 .music h2 span{color:var(--accent)}
 .music p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 13px}
-.spotify-link{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:10px 16px;font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.04em;transition:background .2s,color .2s}
+.spotify-link{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:11px 17px;box-shadow:0 5px 14px rgba(217,111,158,.12);font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.04em;transition:background .2s,color .2s}
 .spotify-link:hover{background:var(--accent);border-color:var(--accent);color:white}
 .play-icon{font-size:15px;color:var(--accent)}
 .scan-note{font:10px 'DM Mono',monospace;color:var(--muted);margin-top:10px}
 .qr-link{flex:0 0 126px;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--muted)}
-.spotify-qr{display:block;width:112px;height:112px;image-rendering:auto;border:5px solid white;border-radius:12px}
+.spotify-qr{display:block;width:112px;height:112px;image-rendering:auto;border:5px solid white;border-radius:16px;box-shadow:0 6px 18px rgba(177,104,145,.12)}
 .qr-link span{font:9px 'DM Mono',monospace;letter-spacing:.11em}
 @media(max-width:520px){
  .music{padding:16px;gap:12px}
@@ -115,13 +115,13 @@ h1 span{color:var(--accent)}
     <div class="music-kicker"><span class="music-dot"></span> lembrei de você</div>
     <h2>Essa ficou<br><span>com a gente.</span></h2>
     <p>Pra ouvir pensando em você.</p>
-    <a class="spotify-link" href="https://open.spotify.com/intl-pt/track/1Tel6xhUjFLlPJ8z0j45bs?si=5251cdf730ff4caa" target="_blank" rel="noopener noreferrer">
+    <a class="spotify-link" href="https://open.spotify.com/intl-pt/track/6q8NBpF6twALMb86FBpLgQ?si=cf0867e2b2914d08" target="_blank" rel="noopener noreferrer">
      <span class="play-icon" aria-hidden="true">↗</span> Abrir no Spotify
     </a>
     <div class="scan-note">Ou escaneie o código com a câmera do celular.</div>
    </div>
-   <a class="qr-link" href="https://open.spotify.com/intl-pt/track/1Tel6xhUjFLlPJ8z0j45bs?si=5251cdf730ff4caa" target="_blank" rel="noopener noreferrer" aria-label="Abrir música no Spotify">
-    <img class="spotify-qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM0AAADNCAIAAACU3mM+AAAFIklEQVR4nO3dy7HcNhRFUcvlVJyDc3C8ysE5OJj2nAM+oS6wSUtrTV/zJ51C4ZL4fPt8Pr/BYb8/fQP8EuSMgpxRkDMKckZBzijIGQU5oyBnFP64//Pff/7V3Mf3f//58etefnxv6VRLz7t0G/cu15084OSJJu7vWXtGQc4oyBkFOaPwRR1wca7nu3Shd1YnF0sPOCmDlv5Tsv/BC+0ZBTmjIGcU5IzCWh1wce7t+f077kmv+fLj7GX6pLK5v6tJ1z77/qE9oyBnFOSMgpxRGNUB5yz1mif9040d//tjJ5XNxud9ivaMgpxRkDMKckbhpXXAxaSLPXnlvdQBzwYR/R9pzyjIGQU5oyBnFEZ1wLn+6cahPkvHLt3VUtGQlSNLsgpDe0ZBzijIGQU5o7BWB2QTdC8mPe5zf32JpSrhqUfQnlGQMwpyRkHOKHxRBzw1ImXjpOL7M298Tf+Uped9ivaMgpxRkDMKckZhbf+AjeNVJiPin1p66NzXgkntcq5m2vi/rz2jIGcU5IyCnFE4OE94qQO+dOykP54tupndxlNnXqI9oyBnFOSMgpxRWBsXdG4UzbnhK+8czHNv41v7pQvdm/xLas8oyBkFOaMgZxR2jguajNNfsnEUTbaR1rkRVk/tfbZ0k9ozCnJGQc4oyBmFb5/P58d//dQA+ey6G9feOXfsknM7FZsfwOvIGQU5oyBnFNa+Byz99WJjp3JjJzp7e77RU0ObzA/g7eSMgpxRkDMKO/cRmxQN71zOM1uaf2Pdc65IMj+At5MzCnJGQc4orNUBky7nU5t/XWw8VbaK0caefjYf4kJ7RkHOKMgZBTmjMNpPOOtx31s681Nr8Z8bNTSpP7KxTNozCnJGQc4oyBmF0feAi42bcG18IT7ZxmDi3BYISyZn3ngb2jMKckZBzijIGYXR/IBJP/Hc94Cl696f6tyQ/3PO9fTND+Dt5IyCnFGQMwo79xM+tzfv5NhzMwAmzk2AuLdxfoD9A3gdOaMgZxTkjMJb5gfc27jm6DvLgns/wSYH2jMKckZBzijIGYUv9hHLJgY/VRZMjs1WQt143XPfEuwjxvPkjIKcUZAzCjvHBd071z+dXCjbIeDexutuLIM20p5RkDMKckZBziiMxgVNjn3JAPlsfnLmnVOdtWcU5IyCnFGQMwpfjAu6eGrjsHu/2gCkp7Y1ntCeUZAzCnJGQc4o7NxP+FzHf6l/+s6RPxs9tQXb5Da0ZxTkjIKcUZAzCl/UARtXm5mUBRurhGz4fNZbf+rLyhLtGQU5oyBnFOSMwhd1QLZwzeRN9EvW/pzcxsTG7y7nZmlozyjIGQU5oyBnFNbWDb14auOwyW28c8rxOxf52Th2S3tGQc4oyBkFOaOwNk84c25V0Y0XOrdF172Nr+mzY7VnFOSMgpxRkDMKo/kBG52bajDx1OD6c4/w1Fqn2jMKckZBzijIGYXRekETk7kF55YeeskmB0t3de8lt6E9oyBnFOSMgpxRGO0nvHEt/o238VQNsXFx08mPn5ouYFwQz5MzCnJGQc4ojOqAp5zrRJ/bCm1jX/7c94/JbdzTnlGQMwpyRkHOKLy0Dsi2JLs/VfYi/tyi/xeTdUMnP9aeUZAzCnJGQc4ojOqAc0N9zi2+n82bzTYOWzp24/YJvgfwOnJGQc4oyBmF0f4BG52bc3vu48G9bF/f7DuE+QG8nZxRkDMKckbhpfsH8JPRnlGQMwpyRkHOKMgZBTmjIGcU5IyCnFH4D55k1QaZrQYUAAAAAElFTkSuQmCC" alt="Código QR para abrir a música no Spotify">
+   <a class="qr-link" href="https://open.spotify.com/intl-pt/track/6q8NBpF6twALMb86FBpLgQ?si=cf0867e2b2914d08" target="_blank" rel="noopener noreferrer" aria-label="Abrir música no Spotify">
+    <img class="spotify-qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM0AAADNCAIAAACU3mM+AAAFIElEQVR4nO3dPW7lNhiG0UyQNc0e0mah02YPsymnV0GDIPmIds5pbVHXvi8+kBJ/fnx8fPwBh/359gfgf0HOKMgZBTmjIGcU5IyCnFGQMwpyRuGv8Y//+fl38zl+/f5318d4NPW4dnyjKVMtr/wnx3/Ryi9vNP7z1TMKckZBzijIGYVPxgEP5zrRU/e9ZFiw0vLUXzTV8R976xtUzyjIGQU5oyBnFObGAQ8r/fGVlsed6I2P6ad6+itd+3PvEsbOfYMP6hkFOaMgZxTkjMLSOOAr2thb3ziGyGbvvEU9oyBnFOSMgpxR+A7jgKmH6dksmnMd/2wBxEbqGQU5oyBnFOSMwtI4IOtyXvL0fGPXfmWW1LklDueoZxTkjIKcUZAzCnPjgDunr6zMwDk3wtj4qVZafnjrG1TPKMgZBTmjIGcUftx5jtglK5BXmlppeeq+d04EelDPKMgZBTmjIGcUPhkHvPX0fPwxpppa6fhvnMW/seWp+2bf0Zh6RkHOKMgZBTmj8Mm8oLeWpN65b+j42nM3GsuWHK98++oZBTmjIGcU5IzC3HnC2TPulZ7+xuk62ShhbOMGpRtN3Ug9oyBnFOSMgpxRuPQcsfG157rnUz89N0gan1C2YuVftzLeUs8oyBkFOaMgZxTm1gmfOzkr2wPnktk7b+2EuvEotPEvP6hnFOSMgpxRkDMKr80LurNPfW6UcG72zluzhqwP4DpyRkHOKMgZhaV1wlPXPlyy+eVUJ3plV9GpprLXA9kCCPWMgpxRkDMKckbhlvMDVoYF2eSWlfcQGyc+vbXX6Qr1jIKcUZAzCnJGYef5AecO4XrI1s1O3ffcNqLZQOdh47evnlGQMwpyRkHOKMyNA8a+Yvf8rcMGxtdmSxw2DgvG1DMKckZBzijIGYWd84KyiTHjlqdki2zPLQz+EuMP9YyCnFGQMwpyRmHp/ICHjbvtT93oYeVGG/f8yTr+Uzfa+N9wfgDXkTMKckZBzih05weMnVsYPHXt2LlVxJm3hjLqGQU5oyBnFOSMwtI64bG3ptyM3dmXz6YJbWzKOmGuI2cU5IyCnFFYmhc0tUX+1DShjSd2PZxreeyS3vqKlabUMwpyRkHOKMgZhdf2DV2RzTg6t+n/xpcll6y4HlPPKMgZBTmjIGcUlvYLurMH+lZvfaO3Xh6Mr32wbyjXkTMKckZBzijsPD/g4a0dct46Xnijc9t5vvUKRz2jIGcU5IyCnFGYWx+wsV88tbZgozsPDpu6dtzUeB3Gyo2mPsaDekZBzijIGQU5o7Dz/ICH7ASrjTc6t2FOdszvlOxG6hkFOaMgZxTkjMLBdcKX9E/fOpngzvMDxs6tT1bPKMgZBTmjIGcUltYJn3Nure/GVQtTvt8QyjiA68gZBTmjIGcUPpkXlD3FnlofkO2JPzXVJ3t3cm6m07l3GOoZBTmjIGcU5IzCznXCU1bWr2Z78a84txDhreMTxr88pp5RkDMKckZBzijsXB8wdufEmLFzE4HudG5KlXpGQc4oyBkFOaNwcL+gjVZmwkw1tXEi0Mq1l5xMsPGsBfWMgpxRkDMKckbha4wDxjaOEsbOvR2Z+unUp5r6GOdOGVPPKMgZBTmjIGcUlsYB50772vjk/eHc5Pqpps69tJiSrSJWzyjIGQU5oyBnFObGAdkk941HE49tPBN444P4jTuhvnVC2YN6RkHOKMgZBTmjcOn5AXwz6hkFOaMgZxTkjIKcUZAzCnJGQc4oyBmF/wAjj8ZXdhO8WQAAAABJRU5ErkJggg==" alt="Código QR para abrir a música no Spotify">
     <span>SCAN TO LISTEN</span>
    </a>
   </section>
